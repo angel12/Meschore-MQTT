@@ -1,5 +1,5 @@
 # MeshCore MQTT Bridge + Repeater
-
+NOTICE: This is untested as of yet, fully vibe coded too so no promises that it won't break anything.
 This project gives you a MeshCore-over-MQTT bridge that matches the `meshcore-cli` API stack, plus a simple MQTT repeater.
 
 ## Components
